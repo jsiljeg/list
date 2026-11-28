@@ -511,6 +511,12 @@
    "producer": "Mayacamas",
    "name": "Cabernet Sauvignon 2019",
    "since": "2026-11-26"
+  },
+  {
+   "producer": "Jakopić",
+   "name": "Terbotz",
+   "where": "glass",
+   "since": "2026-11-28"
   }
  ]
 }
