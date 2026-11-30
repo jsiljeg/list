@@ -193,7 +193,9 @@
         },
         {
          "ref": "david-moret--saint-romain-2023",
-         "price": 16.5
+         "price": 16.5,
+         "anchor": 16.5,
+         "anchorDate": "2026-11-30"
         },
         {
          "ref": "meneghetti--white-2023",
