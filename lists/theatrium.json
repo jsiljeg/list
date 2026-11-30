@@ -312,6 +312,10 @@
          "price": 15,
          "anchor": 15,
          "anchorDate": "2026-09-10"
+        },
+        {
+         "ref": "clos-des-jacobins--saint-emilion-grand-cru-2016",
+         "price": 18.75
         }
        ]
       }
