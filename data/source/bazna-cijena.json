@@ -2572,6 +2572,14 @@
   },
   {
    "shelf": "glass",
+   "ref": "a-clusserath--trittenheimer-apotheke-kabinett-2024",
+   "vol": null,
+   "price": 12,
+   "date": "2026-11-30",
+   "source": "prvi dan na listi (upisao deploy)"
+  },
+  {
+   "shelf": "glass",
    "ref": "azienda-duemani--cifra-2021",
    "vol": null,
    "price": 11,
