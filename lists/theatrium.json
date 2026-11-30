@@ -136,7 +136,9 @@
         },
         {
          "ref": "korak--sauvignon-2024",
-         "price": 8
+         "price": 8,
+         "anchor": 8,
+         "anchorDate": "2026-11-30"
         },
         {
          "ref": "kunjas--posip-2024",
