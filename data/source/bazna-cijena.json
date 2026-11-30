@@ -2908,6 +2908,14 @@
   },
   {
    "shelf": "glass",
+   "ref": "weingut-heymann-lowenstein--riesling-schieferterrassen-2023",
+   "vol": null,
+   "price": 12,
+   "date": "2026-11-30",
+   "source": "prvi dan na listi (upisao deploy)"
+  },
+  {
+   "shelf": "glass",
    "ref": "zilliken--rausch-kabinett-2025",
    "vol": null,
    "price": 13,
