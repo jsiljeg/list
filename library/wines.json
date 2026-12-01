@@ -17715,6 +17715,35 @@
     "es": "La aligoté es la otra uva blanca de Borgoña — la que la región pasó décadas vertiendo en el kir. Este nace de una sola parcela en Meursault, de cepas de más de 50 años, y Jobard le dedica la misma paciencia que a sus Meursault: dos inviernos antes de salir de la bodega."
    },
    "notePlain": true
+  },
+  "tomac--millennium": {
+   "name": "Millennium",
+   "producer": "Tomac",
+   "insight": {
+    "grape": "Plavec žuti 70%, Chardonnay 30%",
+    "region": "Plešivica – Okić, Plešivica",
+    "country": "HR",
+    "style": "sparkling",
+    "body": "light",
+    "aromas": [
+     "apple",
+     "citrus",
+     "white_flowers",
+     "brioche",
+     "wet_stone"
+    ],
+    "pairings": [
+     "aperitif",
+     "light_starters",
+     "oysters",
+     "seafood",
+     "sushi"
+    ],
+    "temp": "6–8",
+    "alcohol": "12.5",
+    "dosage": "Extra Brut"
+   },
+   "terroir": ""
   }
  }
 }
