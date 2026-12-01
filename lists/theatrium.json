@@ -1123,6 +1123,8 @@
         {
          "ref": "remi-jobard--bourgogne-aligote-en-buzigny-vieilles-vignes-2023",
          "price": 140,
+         "anchor": 140,
+         "anchorDate": "2026-12-01",
          "new": true
         },
         {

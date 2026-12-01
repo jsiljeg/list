@@ -2084,6 +2084,14 @@
   },
   {
    "shelf": "bottle",
+   "ref": "remi-jobard--bourgogne-aligote-en-buzigny-vieilles-vignes-2023",
+   "vol": null,
+   "price": 140,
+   "date": "2026-12-01",
+   "source": "prvi dan na listi (upisao deploy)"
+  },
+  {
+   "shelf": "bottle",
    "ref": "remi-jobard--bourgogne-cote-d-or-blanc-2022",
    "vol": null,
    "price": 75,
