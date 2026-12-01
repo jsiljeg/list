@@ -1121,6 +1121,11 @@
          "anchorDate": "2026-09-10"
         },
         {
+         "ref": "remi-jobard--bourgogne-aligote-en-buzigny-vieilles-vignes-2023",
+         "price": 140,
+         "new": true
+        },
+        {
          "ref": "hubert-lignier--aligote-2021",
          "price": 65,
          "anchor": 65,

@@ -17675,6 +17675,46 @@
     "es": "El nombre es literal: el vino madura durante dos inviernos. Cuando Axl Rose, de Guns N' Roses, pasó un día con los Tomac en 2025, les firmó de recuerdo una botella de riesling — pero lo que lo dejó sin palabras, dicen, fue este pinot."
    },
    "notePlain": true
+  },
+  "remi-jobard--bourgogne-aligote-en-buzigny-vieilles-vignes-2023": {
+   "name": "Bourgogne Aligoté En Buzigny Vieilles Vignes 2023",
+   "producer": "Rémi Jobard",
+   "insight": {
+    "grape": "Aligoté",
+    "region": "Côte de Beaune, Bourgogne",
+    "country": "FR",
+    "style": "white_mineral",
+    "body": "light",
+    "aromas": [
+     "green_apple",
+     "citrus",
+     "white_flowers",
+     "white_stone_fruit",
+     "wet_stone"
+    ],
+    "pairings": [
+     "oysters",
+     "white_fish",
+     "seafood",
+     "asparagus",
+     "cheese_hard"
+    ],
+    "temp": "8–10",
+    "alcohol": "13",
+    "sweetness": "dry"
+   },
+   "terroir": "En Buzigny",
+   "note": {
+    "hr": "Aligoté je druga bijela sorta Burgundije — ona koju je regija desetljećima slala u kir. Ovaj raste na jednoj parceli u Meursaultu, na trsovima starijim od 50 godina, a Jobard mu daje isto strpljenje kao svojim Meursaultima: dvije zime prije nego što ga pusti iz podruma.",
+    "en": "Aligoté is Burgundy's other white grape — the one the region spent decades pouring into kir. This one grows on a single parcel in Meursault, on vines more than 50 years old, and Jobard gives it the same patience as his Meursaults: two winters before it leaves the cellar.",
+    "it": "L'Aligoté è l'altra uva bianca della Borgogna — quella che la regione per decenni ha versato nel kir. Questo nasce da un'unica parcella a Meursault, da viti di oltre 50 anni, e Jobard gli concede la stessa pazienza dei suoi Meursault: due inverni prima di lasciare la cantina.",
+    "fr": "L'aligoté est l'autre cépage blanc de la Bourgogne — celui que la région a versé pendant des décennies dans le kir. Celui-ci vient d'une seule parcelle à Meursault, de vignes de plus de 50 ans, et Jobard lui accorde la même patience qu'à ses meursaults : deux hivers avant de quitter la cave.",
+    "de": "Aligoté ist Burgunds andere weiße Rebsorte — die, die die Region jahrzehntelang in den Kir gegossen hat. Dieser wächst auf einer einzigen Parzelle in Meursault, an Reben, die älter als 50 Jahre sind, und Jobard gönnt ihm dieselbe Geduld wie seinen Meursaults: zwei Winter, bevor er den Keller verlässt.",
+    "zh": "阿里高特是勃艮第的另一个白葡萄品种——这个产区几十年来都把它倒进基尔酒里。这一款来自默尔索的单一地块，葡萄藤树龄超过 50 年，而 Jobard 给它的耐心，和给他的默尔索一样：要经过两个冬天才离开酒窖。",
+    "sl": "Aligoté je druga bela sorta Burgundije — tista, ki jo je regija desetletja zlivala v kir. Ta raste na eni sami parceli v Meursaultu, na trtah, starejših od 50 let, Jobard pa mu nameni enako potrpežljivost kot svojim Meursaultom: dve zimi, preden zapusti klet.",
+    "es": "La aligoté es la otra uva blanca de Borgoña — la que la región pasó décadas vertiendo en el kir. Este nace de una sola parcela en Meursault, de cepas de más de 50 años, y Jobard le dedica la misma paciencia que a sus Meursault: dos inviernos antes de salir de la bodega."
+   },
+   "notePlain": true
   }
  }
 }
