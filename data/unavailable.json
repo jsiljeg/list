@@ -643,6 +643,12 @@
    "producer": "Résonance Vineyard",
    "name": "Resonance 2015",
    "since": "2026-11-30"
+  },
+  {
+   "producer": "David Moret",
+   "name": "Saint-Romain 2023",
+   "where": "glass",
+   "since": "2026-12-01"
   }
  ]
 }
