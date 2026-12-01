@@ -14,6 +14,8 @@
         {
          "ref": "tomac--millennium",
          "price": 7,
+         "anchor": 7,
+         "anchorDate": "2026-12-01",
          "new": true
         },
         {
@@ -427,6 +429,8 @@
         {
          "ref": "tomac--millennium",
          "price": 45,
+         "anchor": 45,
+         "anchorDate": "2026-12-01",
          "new": true
         },
         {
@@ -958,6 +962,8 @@
         {
          "ref": "bernhard-ott--gruner-veltliner-ried-gmirk-2025",
          "price": 120,
+         "anchor": 120,
+         "anchorDate": "2026-12-01",
          "new": true
         },
         {
