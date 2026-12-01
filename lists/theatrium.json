@@ -956,6 +956,11 @@
          "anchorDate": "2026-09-10"
         },
         {
+         "ref": "bernhard-ott--gruner-veltliner-ried-gmirk-2025",
+         "price": 120,
+         "new": true
+        },
+        {
          "ref": "weingut-prager--gruner-veltliner-federspiel-ried-hinter-der-burg-2024",
          "price": 110,
          "anchor": 110,

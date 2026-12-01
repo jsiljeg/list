@@ -594,6 +594,8 @@
     "Trittenheim": "特里滕海姆",
     "Vižinada": "维日纳达",
     "Wagram": "瓦格拉姆",
+    "Gösing": "格辛",
+    "Ried Gmirk": "格米尔克园",
     "Wehlen": "韦伦",
     "Weißenkirchen": "魏森基兴",
     "Westhofen": "韦斯特霍芬",

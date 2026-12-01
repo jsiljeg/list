@@ -17744,6 +17744,47 @@
     "dosage": "Extra Brut"
    },
    "terroir": ""
+  },
+  "bernhard-ott--gruner-veltliner-ried-gmirk-2025": {
+   "name": "Grüner Veltliner Ried Gmirk 2025",
+   "producer": "Bernhard Ott",
+   "insight": {
+    "grape": "Grüner Veltliner",
+    "region": "Gösing, Wagram, Niederösterreich",
+    "country": "AT",
+    "style": "white_mineral",
+    "body": "medium",
+    "aromas": [
+     "candied_orange",
+     "tropical",
+     "floral",
+     "pepper"
+    ],
+    "pairings": [
+     "asparagus",
+     "vegetables",
+     "veal",
+     "white_fish",
+     "asian"
+    ],
+    "temp": "8–10",
+    "alcohol": "13",
+    "sweetness": "dry"
+   },
+   "terroir": "Ried Gmirk",
+   "ratings": [
+    {
+     "critic": "Robert Parker",
+     "score": "94",
+     "checked": "2026-12-01"
+    },
+    {
+     "critic": "Falstaff",
+     "score": "94-96",
+     "checked": "2026-12-01"
+    }
+   ],
+   "notePlain": true
   }
  }
 }
