@@ -1500,3 +1500,14 @@ test("the staff page tells a visitor nothing about how access works", () => {
   const shown = (js.match(/textContent = [^;]+;|new Error\([^)]*\)/g) || []).join(" ");
   expect(shown).not.toMatch(/fine-grained|Contents: Read|jsiljeg\/list/);
 });
+
+// Guards the 2026-11-30 deploy that stopped on one 503 from GitHub Pages while
+// carrying the cjenik archive over: fetchLive must retry a 5xx and network
+// errors, and must not retry a 4xx (a 404 manifest starts a new archive).
+test("cjenik: the live archive fetch retries a 5xx, not a 4xx", () => {
+  const src = readFileSync(new URL("../scripts/make-cjenik.mjs", import.meta.url), "utf8");
+  const fn = src.slice(src.indexOf("async function fetchLive"), src.indexOf("async function site"));
+  expect(fn).toMatch(/r\.status < 500/);
+  expect(fn).toMatch(/catch \(e\)/);
+  expect(fn).toMatch(/tries/);
+});

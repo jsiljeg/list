@@ -210,9 +210,21 @@ ${old.map(li).join("\n") || "    <li><span>nema</span></li>"}
 `;
 }
 
-async function fetchLive(url) {
-  const r = await fetch(url + (url.includes("?") ? "&" : "?") + "t=" + Date.now(), { cache: "no-store" });
-  return r;
+// GitHub Pages answers the odd 5xx (one stopped the deploy on 2026-11-30 with a
+// 503). Retry those, and network errors, a few times; a 404 or other 4xx is an
+// answer and is returned at once.
+async function fetchLive(url, tries = 4, wait = 2000) {
+  for (let i = 1; ; i++) {
+    try {
+      const r = await fetch(url + (url.includes("?") ? "&" : "?") + "t=" + Date.now(), { cache: "no-store" });
+      if (r.status < 500 || i >= tries) return r;
+      console.log(`cjenik: ${url} answered ${r.status}, retry ${i}/${tries - 1}`);
+    } catch (e) {
+      if (i >= tries) throw e;
+      console.log(`cjenik: ${url} failed (${e.message}), retry ${i}/${tries - 1}`);
+    }
+    await new Promise((res) => setTimeout(res, wait * i));
+  }
 }
 
 async function site(dir, now = new Date()) {
