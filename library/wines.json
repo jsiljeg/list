@@ -17825,6 +17825,45 @@
     "es": "Fermenta y se cría en grandes toneles de acacia, no de roble francés. La acacia no aporta ni vainilla ni tostado: le da al vino cuerpo y suavidad, y al Sauvignon le deja todo aquello por lo que lo reconoces."
    },
    "notePlain": true
+  },
+  "domaine-dureuil-janthial--rully-chene-2022": {
+   "name": "Rully Chêne 2022",
+   "producer": "Domaine Dureuil-Janthial",
+   "insight": {
+    "grape": "Chardonnay",
+    "region": "Rully, Côte Chalonnaise, Bourgogne",
+    "country": "FR",
+    "style": "white_rich",
+    "body": "medium",
+    "aromas": [
+     "white_flowers",
+     "citrus",
+     "peach",
+     "wet_stone",
+     "hazelnut"
+    ],
+    "pairings": [
+     "poultry",
+     "white_fish",
+     "risotto",
+     "veal"
+    ],
+    "temp": "10–12",
+    "alcohol": "13",
+    "sweetness": "dry"
+   },
+   "terroir": "Chêne",
+   "note": {
+    "hr": "Chêne na francuskom znači hrast, ali ovdje je to ime vinograda, ne bačve: jedan od najviših i najhladnijih položaja u Rullyju, pri vrhu brda Montpalais, okrenut istoku. Ta se hladnoća pije — napeto, precizno bijelo, s malo travnate energije Pulignyja.",
+    "en": "Chêne is French for oak, but here it names the vineyard, not the barrel: one of the highest and coolest sites in Rully, near the top of the Montpalais hill, facing east. You can taste the cold — a taut, precise white with a little of Puligny's herbal energy.",
+    "it": "Chêne in francese vuol dire quercia, ma qui è il nome della vigna, non della botte: uno dei vigneti più alti e più freschi di Rully, vicino alla cima della collina di Montpalais, esposto a est. Quel fresco si sente nel bicchiere — un bianco teso e preciso, con un po' dell'energia erbacea di Puligny.",
+    "fr": "Ici, Chêne n'est pas le fût mais le nom de la vigne : l'un des coteaux les plus hauts et les plus frais de Rully, près du sommet de la montagne de Montpalais, exposé à l'est. Cette fraîcheur se boit — un blanc tendu et précis, avec un peu de l'énergie herbacée de Puligny.",
+    "de": "Chêne heißt auf Französisch Eiche, doch hier ist es der Name des Weinbergs, nicht des Fasses: eine der höchsten und kühlsten Lagen von Rully, nahe dem Gipfel des Montpalais, nach Osten geneigt. Die Kühle schmeckt man — ein straffer, präziser Weißer mit etwas von Pulignys kräutriger Energie.",
+    "zh": "Chêne 在法语里是“橡树”，但在这里它是葡萄园的名字，而不是橡木桶：吕利最高、最凉爽的地块之一，靠近蒙帕莱山顶，朝东。这份凉意喝得出来——紧致、精准的白葡萄酒，带一点普里尼式的草本活力。",
+    "sl": "Chêne po francosko pomeni hrast, a tu je ime vinograda, ne soda: ena najvišjih in najhladnejših leg v Rullyju, blizu vrha hriba Montpalais, obrnjena proti vzhodu. Ta hlad se pije — napeto, natančno belo, z malo zeliščne energije Pulignyja.",
+    "es": "Chêne significa roble en francés, pero aquí es el nombre del viñedo, no de la barrica: uno de los parajes más altos y frescos de Rully, cerca de la cima de la colina de Montpalais, orientado al este. Ese frescor se bebe — un blanco tenso y preciso, con algo de la energía herbácea de Puligny."
+   },
+   "notePlain": true
   }
  }
 }

@@ -419,6 +419,7 @@
     "Sous la Velle": "苏拉维尔",
     "En Buzigny": "比兹尼",
     "Montmorin": "蒙莫兰",
+    "Chêne": "谢讷",
     "Best of 17 Grands Crus + Hautvillers Premier Cru": "十七特级园精选与欧维莱一级园",
     "Albesani": "阿尔贝萨尼",
     "Asili": "阿西利",

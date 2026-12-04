@@ -1106,6 +1106,11 @@
          "anchorDate": "2026-09-10"
         },
         {
+         "ref": "domaine-dureuil-janthial--rully-chene-2022",
+         "price": 130,
+         "new": true
+        },
+        {
          "ref": "david-moret--saint-romain-2023",
          "price": 115,
          "anchor": 115,
