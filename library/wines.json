@@ -17864,6 +17864,45 @@
     "es": "Chêne significa roble en francés, pero aquí es el nombre del viñedo, no de la barrica: uno de los parajes más altos y frescos de Rully, cerca de la cima de la colina de Montpalais, orientado al este. Ese frescor se bebe — un blanco tenso y preciso, con algo de la energía herbácea de Puligny."
    },
    "notePlain": true
+  },
+  "piquentum--refosk-2023": {
+   "name": "Refošk 2023",
+   "producer": "Piquentum",
+   "insight": {
+    "grape": "Refošk",
+    "region": "Centralna Istra, Hrvatska Istra",
+    "country": "HR",
+    "style": "red_medium",
+    "body": "medium",
+    "aromas": [
+     "plum",
+     "sour_cherry",
+     "cocoa",
+     "earth"
+    ],
+    "pairings": [
+     "beef",
+     "stews",
+     "truffles",
+     "charcuterie",
+     "cheese_hard"
+    ],
+    "temp": "16–18",
+    "alcohol": "14",
+    "sweetness": "dry"
+   },
+   "terroir": "",
+   "note": {
+    "hr": "Etiketa je kišomjer. Svaka točka je jedan mjesec, od listopada 2022. do berbe u rujnu 2023., čita se u redovima slijeva nadesno, a što je točka veća, to je više kiše palo. Na ovoj se vidi mokar studeni i prosinac, kišno ljeto i gotovo suh rujan, baš kad se bralo.",
+    "en": "The label is a rain gauge. Each dot is one month, from October 2022 to the harvest in September 2023, read in rows from left to right, and the bigger the dot, the more rain fell. On this one you can see a wet November and December, a rainy summer and an almost dry September, just when the grapes were picked.",
+    "it": "L'etichetta è un pluviometro. Ogni cerchio è un mese, da ottobre 2022 alla vendemmia di settembre 2023, si legge per righe da sinistra a destra, e più il cerchio è grande, più è piovuto. Su questa si vedono un novembre e un dicembre bagnati, un'estate piovosa e un settembre quasi asciutto, proprio quando si vendemmiava.",
+    "fr": "L'étiquette est un pluviomètre. Chaque point est un mois, d'octobre 2022 aux vendanges de septembre 2023 ; elle se lit en lignes, de gauche à droite, et plus le point est gros, plus il a plu. Sur celle-ci, on voit un novembre et un décembre humides, un été pluvieux et un septembre presque sec, juste au moment des vendanges.",
+    "de": "Das Etikett ist ein Regenmesser. Jeder Punkt ist ein Monat, von Oktober 2022 bis zur Lese im September 2023, gelesen in Zeilen von links nach rechts, und je größer der Punkt, desto mehr Regen fiel. Auf diesem sieht man einen nassen November und Dezember, einen verregneten Sommer und einen fast trockenen September, genau zur Lese.",
+    "zh": "这张酒标是一个雨量计。每个圆点代表一个月，从 2022 年 10 月到 2023 年 9 月采收，按行从左往右读，圆点越大，雨下得越多。这一瓶上能看出潮湿的 11 月和 12 月、多雨的夏天，以及采收时几乎无雨的 9 月。",
+    "sl": "Etiketa je dežemer. Vsaka pika je en mesec, od oktobra 2022 do trgatve septembra 2023, bere se v vrsticah od leve proti desni, in večja ko je pika, več dežja je padlo. Na tej se vidijo moker november in december, deževno poletje in skoraj suh september, ravno ko so trgali.",
+    "es": "La etiqueta es un pluviómetro. Cada punto es un mes, de octubre de 2022 a la vendimia de septiembre de 2023; se lee por filas de izquierda a derecha, y cuanto mayor es el punto, más llovió. En esta se ven un noviembre y un diciembre húmedos, un verano lluvioso y un septiembre casi seco, justo cuando se vendimiaba."
+   },
+   "notePlain": true
   }
  }
 }
