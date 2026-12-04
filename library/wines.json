@@ -17903,6 +17903,47 @@
     "es": "La etiqueta es un pluviómetro. Cada punto es un mes, de octubre de 2022 a la vendimia de septiembre de 2023; se lee por filas de izquierda a derecha, y cuanto mayor es el punto, más llovió. En esta se ven un noviembre y un diciembre húmedos, un verano lluvioso y un septiembre casi seco, justo cuando se vendimiaba."
    },
    "notePlain": true
+  },
+  "alphonse-mellot--sancerre-blanc-la-moussiere-2025": {
+   "name": "Sancerre Blanc La Moussière 2025",
+   "producer": "Alphonse Mellot",
+   "insight": {
+    "grape": "Sauvignon Blanc",
+    "region": "Sancerre, Loire",
+    "country": "FR",
+    "style": "white_mineral",
+    "body": "medium",
+    "aromas": [
+     "white_flowers",
+     "candied_citrus",
+     "grapefruit",
+     "chalk",
+     "sweet_spice",
+     "saline"
+    ],
+    "pairings": [
+     "asparagus",
+     "cheese_fresh",
+     "shellfish",
+     "white_fish",
+     "poultry"
+    ],
+    "temp": "10–12",
+    "alcohol": "14.5",
+    "sweetness": "dry"
+   },
+   "terroir": "La Moussière",
+   "note": {
+    "hr": "Pola ovog vina vrije u novim bačvama, a zatim 7 do 8 mjeseci leži na finom talogu — za Sancerre neuobičajeno, i otud oblina koju klasični Sancerre iz inoksa nema. Napetost mu vraća tlo: kimeridžijski lapor, isti onaj na kojem raste Chablis. Bogato u ustima, a slankasto i oštro na kraju.",
+    "en": "Half of this wine ferments in new barrels and then rests 7 to 8 months on its fine lees — unusual for Sancerre, and the source of a roundness the classic steel-tank Sancerre does not have. The soil gives the tension back: Kimmeridgian marl, the same that Chablis grows on. Rich on the palate, saline and sharp at the finish.",
+    "it": "Metà di questo vino fermenta in barrique nuove e poi riposa 7-8 mesi sulle fecce fini — insolito per un Sancerre, e da qui la rotondità che il Sancerre classico in acciaio non ha. La tensione gliela restituisce il suolo: marna kimmeridgiana, la stessa su cui cresce lo Chablis. Ricco in bocca, sapido e teso nel finale.",
+    "fr": "La moitié de ce vin fermente en fûts neufs, puis repose 7 à 8 mois sur lies fines — inhabituel pour un sancerre, et d'où cette rondeur que le sancerre classique en cuve n'a pas. La tension, c'est le sol qui la rend : la marne kimméridgienne, la même que celle de Chablis. Riche en bouche, salin et tranchant en finale.",
+    "de": "Die Hälfte dieses Weins gärt in neuen Barriques und ruht danach 7 bis 8 Monate auf der Feinhefe — ungewöhnlich für Sancerre, und daher die Rundung, die der klassische Sancerre aus dem Stahltank nicht hat. Die Spannung gibt ihm der Boden zurück: Kimmeridge-Mergel, derselbe, auf dem Chablis wächst. Reich am Gaumen, salzig und straff im Abgang.",
+    "zh": "这款酒一半在新橡木桶中发酵，随后在细酒泥上静置7到8个月——这在桑塞尔并不常见，也因此有了经典不锈钢桶桑塞尔所没有的圆润。张力则来自土壤：启莫里阶泥灰岩，与夏布利同源。入口丰满，收尾咸鲜而锐利。",
+    "sl": "Polovica tega vina fermentira v novih sodih, nato pa 7 do 8 mesecev leži na finih drožeh — za Sancerre nenavadno, in od tod zaobljenost, ki je klasični Sancerre iz inoksa nima. Napetost mu vrne tla: kimeridžijski lapor, isti, na katerem raste Chablis. Bogato v ustih, slankasto in ostro v zaključku.",
+    "es": "La mitad de este vino fermenta en barricas nuevas y luego reposa 7 a 8 meses sobre sus lías finas — algo inusual en Sancerre, y de ahí una redondez que el Sancerre clásico de depósito no tiene. La tensión se la devuelve el suelo: marga kimmeridgiense, la misma sobre la que crece Chablis. Rico en boca, salino y afilado en el final."
+   },
+   "notePlain": true
   }
  }
 }

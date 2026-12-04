@@ -1302,6 +1302,11 @@
          "anchorDate": "2026-09-10"
         },
         {
+         "ref": "alphonse-mellot--sancerre-blanc-la-moussiere-2025",
+         "price": 90,
+         "new": true
+        },
+        {
          "ref": "domaine-albert-mann--riesling-2022",
          "price": 81,
          "anchor": 81,

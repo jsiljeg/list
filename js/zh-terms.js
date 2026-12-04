@@ -401,6 +401,7 @@
     "Corvées des Vignes": "科尔韦德维涅",
     "Les Frionnes": "弗里翁",
     "Les Monts Damnés": "蒙丹",
+    "La Moussière": "穆西埃尔",
     "Les Murgers des Dents de Chien": "犬齿石垣园",
     "Les Narvaux Dessus": "上纳沃",
     "Les Pelles": "佩勒",
