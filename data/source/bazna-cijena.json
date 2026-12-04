@@ -1948,6 +1948,14 @@
   },
   {
    "shelf": "bottle",
+   "ref": "peter-dipoli--sauvignon-voglar-2022",
+   "vol": null,
+   "price": 100,
+   "date": "2026-12-04",
+   "source": "prvi dan na listi (upisao deploy)"
+  },
+  {
+   "shelf": "bottle",
    "ref": "petrac--bregh-blanc-de-blancs",
    "vol": null,
    "price": 59,

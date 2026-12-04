@@ -1410,7 +1410,9 @@
         },
         {
          "ref": "peter-dipoli--sauvignon-voglar-2022",
-         "price": 100
+         "price": 100,
+         "anchor": 100,
+         "anchorDate": "2026-12-04"
         },
         {
          "ref": "damijan-podversic--ribolla-2015",
