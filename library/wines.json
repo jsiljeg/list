@@ -17785,6 +17785,46 @@
     }
    ],
    "notePlain": true
+  },
+  "peter-dipoli--sauvignon-voglar-2022": {
+   "name": "Sauvignon Voglar 2022",
+   "producer": "Peter Dipoli",
+   "insight": {
+    "grape": "Sauvignon Blanc",
+    "region": "Cortaccia, Alto Adige",
+    "country": "IT",
+    "style": "white_aromatic",
+    "body": "medium",
+    "aromas": [
+     "elderflower",
+     "lime",
+     "green_apple",
+     "meadow_herbs",
+     "flint"
+    ],
+    "pairings": [
+     "asparagus",
+     "cheese_fresh",
+     "white_fish",
+     "seafood",
+     "grilled_fish"
+    ],
+    "temp": "8–10",
+    "alcohol": "13",
+    "sweetness": "dry"
+   },
+   "terroir": "Voglar",
+   "note": {
+    "hr": "Vrije i sazrijeva u velikim bačvama od bagrema, a ne od francuskog hrasta. Bagrem ne daje ni vaniliju ni tost: vinu daje punoću i mekoću, a Sauvignonu ostavlja sve ono po čemu ga prepoznajete.",
+    "en": "It ferments and matures in large acacia casks, not French oak. Acacia gives no vanilla and no toast: it lends the wine weight and softness and leaves the Sauvignon everything you know it by.",
+    "it": "Fermenta e matura in grandi botti di acacia, non di rovere francese. L'acacia non dà né vaniglia né tostatura: regala al vino pienezza e morbidezza e lascia al Sauvignon tutto ciò per cui lo riconoscete.",
+    "fr": "Il fermente et s'élève en grands foudres d'acacia, pas en chêne français. L'acacia n'apporte ni vanille ni toasté : il donne au vin de l'ampleur et du moelleux, et laisse au Sauvignon tout ce qui le fait reconnaître.",
+    "de": "Er gärt und reift in großen Akazienfässern, nicht in französischer Eiche. Akazie bringt weder Vanille noch Röstnoten: Sie gibt dem Wein Fülle und Weichheit und lässt dem Sauvignon alles, woran man ihn erkennt.",
+    "zh": "它在大型刺槐木桶中发酵和陈酿，而不是法国橡木桶。刺槐木不带来香草，也不带来烘烤味：它给酒以饱满与柔和，而把长相思赖以辨认的一切原样留给它。",
+    "sl": "Vre in zori v velikih sodih iz akacije, ne iz francoskega hrasta. Akacija ne da ne vanilje ne praženosti: vinu da polnost in mehkobo, sauvignonu pa pusti vse, po čemer ga prepoznate.",
+    "es": "Fermenta y se cría en grandes toneles de acacia, no de roble francés. La acacia no aporta ni vainilla ni tostado: le da al vino cuerpo y suavidad, y al Sauvignon le deja todo aquello por lo que lo reconoces."
+   },
+   "notePlain": true
   }
  }
 }

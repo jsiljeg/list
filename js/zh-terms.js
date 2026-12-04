@@ -441,6 +441,8 @@
     "Krafuss": "克拉富斯",
     "Löwengang": "勒文冈",
     "Magrè": "马格雷",
+    "Cortaccia": "科尔塔恰",
+    "Voglar": "沃格拉尔",
     "Aulerde": "奥尔埃德",
     "Gaisböhl": "盖斯伯尔",
     "Idig": "伊迪希",
