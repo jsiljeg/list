@@ -1619,6 +1619,8 @@
         {
          "ref": "piquentum--refosk-2023",
          "price": 70,
+         "anchor": 70,
+         "anchorDate": "2026-12-04",
          "new": true
         },
         {
