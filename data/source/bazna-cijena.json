@@ -844,6 +844,14 @@
   },
   {
    "shelf": "bottle",
+   "ref": "domaine-dureuil-janthial--rully-chene-2022",
+   "vol": null,
+   "price": 130,
+   "date": "2026-12-04",
+   "source": "prvi dan na listi (upisao deploy)"
+  },
+  {
+   "shelf": "bottle",
    "ref": "domaine-eden--cabernet-sauvignon-2017",
    "vol": null,
    "price": 170,

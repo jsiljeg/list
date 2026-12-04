@@ -1108,6 +1108,8 @@
         {
          "ref": "domaine-dureuil-janthial--rully-chene-2022",
          "price": 130,
+         "anchor": 130,
+         "anchorDate": "2026-12-04",
          "new": true
         },
         {
