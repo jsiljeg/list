@@ -76,6 +76,14 @@
   },
   {
    "shelf": "bottle",
+   "ref": "alphonse-mellot--sancerre-blanc-la-moussiere-2025",
+   "vol": null,
+   "price": 90,
+   "date": "2026-12-04",
+   "source": "prvi dan na listi (upisao deploy)"
+  },
+  {
+   "shelf": "bottle",
    "ref": "angelo-gaja--barbaresco-2020",
    "vol": null,
    "price": 745,

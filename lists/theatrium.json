@@ -1304,6 +1304,8 @@
         {
          "ref": "alphonse-mellot--sancerre-blanc-la-moussiere-2025",
          "price": 90,
+         "anchor": 90,
+         "anchorDate": "2026-12-04",
          "new": true
         },
         {
