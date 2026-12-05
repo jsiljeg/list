@@ -256,6 +256,10 @@
    "none": "nije na karti",
    "why": "Château Pavie Macquin"
   },
+  "CHATEAU PEDESCLAUX": {
+   "ref": "chateau-pedesclaux--pauillac-2015",
+   "vol": 0.75
+  },
   "CHATEU LA POINTE, POMEROL 2015 0,75L": {
    "ref": "chateau-la-pointe--la-pointe-rouge-2022",
    "vol": 0.75
