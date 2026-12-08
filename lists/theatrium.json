@@ -28,8 +28,7 @@
          "ref": "petrac--bregh-blanc-de-blancs",
          "price": 10,
          "anchor": 10,
-         "anchorDate": "2026-09-10",
-         "new": true
+         "anchorDate": "2026-09-10"
         },
         {
          "ref": "jakopic--terbotz",
@@ -392,8 +391,7 @@
          "ref": "petrac--bregh-blanc-de-blancs",
          "price": 59,
          "anchor": 59,
-         "anchorDate": "2026-09-10",
-         "new": true
+         "anchorDate": "2026-09-10"
         },
         {
          "ref": "sember--pavel",
