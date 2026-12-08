@@ -15,8 +15,7 @@
          "ref": "tomac--millennium",
          "price": 7,
          "anchor": 7,
-         "anchorDate": "2026-12-01",
-         "new": true
+         "anchorDate": "2026-12-01"
         },
         {
          "ref": "petrac--bregh-rose",
@@ -430,8 +429,7 @@
          "ref": "tomac--millennium",
          "price": 45,
          "anchor": 45,
-         "anchorDate": "2026-12-01",
-         "new": true
+         "anchorDate": "2026-12-01"
         },
         {
          "ref": "contarini--prosecco-millesimato-2023",
