@@ -43,6 +43,10 @@
          "anchorDate": "2026-09-10"
         },
         {
+         "ref": "movia--puro-brut",
+         "price": 10
+        },
+        {
          "ref": "meneghetti--blanc-de-blancs",
          "price": 11,
          "anchor": 11,
