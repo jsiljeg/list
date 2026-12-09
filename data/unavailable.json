@@ -665,6 +665,12 @@
    "producer": "Petrač",
    "name": "Karizma Cuvée 2022",
    "since": "2026-12-09"
+  },
+  {
+   "producer": "Petrač",
+   "name": "Bregh Rose",
+   "where": "glass",
+   "since": "2026-12-09"
   }
  ]
 }
