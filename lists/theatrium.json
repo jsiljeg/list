@@ -44,11 +44,15 @@
         },
         {
          "ref": "movia--puro-brut",
-         "price": 10
+         "price": 10,
+         "anchor": 10,
+         "anchorDate": "2026-12-09"
         },
         {
          "ref": "movia--puro-rose",
-         "price": 10
+         "price": 10,
+         "anchor": 10,
+         "anchorDate": "2026-12-09"
         },
         {
          "ref": "meneghetti--blanc-de-blancs",

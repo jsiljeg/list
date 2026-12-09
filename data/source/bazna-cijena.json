@@ -2860,6 +2860,22 @@
   },
   {
    "shelf": "glass",
+   "ref": "movia--puro-brut",
+   "vol": null,
+   "price": 10,
+   "date": "2026-12-09",
+   "source": "prvi dan na listi (upisao deploy)"
+  },
+  {
+   "shelf": "glass",
+   "ref": "movia--puro-rose",
+   "vol": null,
+   "price": 10,
+   "date": "2026-12-09",
+   "source": "prvi dan na listi (upisao deploy)"
+  },
+  {
+   "shelf": "glass",
    "ref": "niko-bura--prosek-ruza-dalmatinska",
    "vol": null,
    "price": 8,
