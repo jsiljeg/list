@@ -17972,6 +17972,50 @@
    },
    "terroir": "",
    "notePlain": true
+  },
+  "gian-luca-mazzella--paterico-taurasi-riserva-2020": {
+   "name": "Paterico Taurasi Riserva 2020",
+   "producer": "Gian Luca Mazzella",
+   "insight": {
+    "grape": "Aglianico",
+    "region": "Paternopoli, Taurasi, Campania",
+    "country": "IT",
+    "style": "red_full",
+    "body": "full",
+    "aromas": [
+     "blueberry",
+     "blackberry",
+     "plum",
+     "eucalyptus",
+     "violet",
+     "white_pepper"
+    ],
+    "pairings": [
+     "beef",
+     "lamb",
+     "game",
+     "stews",
+     "cheese_hard"
+    ],
+    "temp": "16–18",
+    "alcohol": "13.5",
+    "sweetness": "dry"
+   },
+   "terroir": "",
+   "note": {
+    "hr": "Na etiketi je sveti Pavao: „debet in spe qui arat arare“ — tko ore, neka ore u nadi. Mazzella je diplomirao teologiju, a ovo vino traži upravo tu vrstu strpljenja: cijele bobice macerirale su se do 4 mjeseca, a zatim 4 godine odležale u neprženim hrastovim bačvama. Tek 3.992 numerirane boce.",
+    "en": "The label quotes St Paul: “debet in spe qui arat arare” — he who ploughs should plough in hope. Mazzella studied theology, and this wine asks for exactly that patience: whole berries macerated for up to 4 months, then 4 years in untoasted oak. Just 3,992 numbered bottles.",
+    "it": "In etichetta c'è san Paolo: «debet in spe qui arat arare», chi ara deve arare nella speranza. Mazzella ha studiato teologia, e questo vino chiede proprio quella pazienza: acini interi macerati fino a 4 mesi, poi 4 anni in botti di rovere non tostato. Appena 3.992 bottiglie numerate.",
+    "fr": "L'étiquette cite saint Paul : « debet in spe qui arat arare », celui qui laboure doit labourer avec espérance. Mazzella a étudié la théologie, et ce vin demande exactement cette patience : des baies entières macérées jusqu'à 4 mois, puis 4 ans en fûts de chêne non chauffé. À peine 3 992 bouteilles numérotées.",
+    "de": "Auf dem Etikett steht Paulus: „debet in spe qui arat arare“ – wer pflügt, soll auf Hoffnung pflügen. Mazzella hat Theologie studiert, und dieser Wein verlangt genau diese Geduld: ganze Beeren, bis zu 4 Monate auf der Maische, dann 4 Jahre in ungetoastetem Eichenholz. Nur 3.992 nummerierte Flaschen.",
+    "zh": "酒标上引的是圣保罗：“debet in spe qui arat arare”——耕地的人当存着指望去耕。马泽拉学过神学，这款酒要的正是这种耐心：整粒浆果浸渍长达 4 个月，再在未烘烤的橡木桶中陈放 4 年。仅 3.992 瓶，逐瓶编号。",
+    "sl": "Na etiketi je sveti Pavel: »debet in spe qui arat arare« – kdor orje, naj orje v upanju. Mazzella je študiral teologijo, in to vino zahteva prav takšno potrpežljivost: cele jagode so se macerirale do 4 mesece, nato 4 leta zorele v nepraženih hrastovih sodih. Le 3.992 oštevilčenih steklenic.",
+    "es": "La etiqueta cita a san Pablo: «debet in spe qui arat arare», el que ara debe arar con esperanza. Mazzella estudió teología, y este vino pide justo esa paciencia: uvas enteras maceradas hasta 4 meses y luego 4 años en barricas de roble sin tostar. Apenas 3.992 botellas numeradas."
+   },
+   "notePlain": true,
+   "tags": [
+    "rare"
+   ]
   }
  }
 }

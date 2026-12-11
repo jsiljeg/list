@@ -91,6 +91,7 @@
     "Zinfandel": "仙粉黛",
     "Cabernet": "赤霞珠",
     "Nebbiolo": "内比奥罗",
+    "Aglianico": "艾格尼科",
     // Indigenous / regional grapes — no established Chinese name, so careful
     // phonetic transliteration; Latin kept alongside for label-matching.
     "Babić": "巴比奇",
@@ -544,6 +545,9 @@
     "Brkač": "布尔卡奇",
     "Komarna": "科马尔纳",
     "Castiglione Falletto": "卡斯蒂利翁内-法莱托",
+    "Paternopoli": "帕泰尔诺波利",
+    "Taurasi": "图拉斯",
+    "Campania": "坎帕尼亚",
     "Neive": "内伊韦",
     "Magliano in Toscana": "马利亚诺",
     "Riparbella": "里帕尔贝拉",
