@@ -2184,6 +2184,8 @@
         {
          "ref": "miani--merlot-2022",
          "price": 250,
+         "anchor": 250,
+         "anchorDate": "2026-12-11",
          "new": true
         },
         {

@@ -1740,6 +1740,14 @@
   },
   {
    "shelf": "bottle",
+   "ref": "miani--merlot-2022",
+   "vol": null,
+   "price": 250,
+   "date": "2026-12-11",
+   "source": "prvi dan na listi (upisao deploy)"
+  },
+  {
+   "shelf": "bottle",
    "ref": "milos--stagnum-2016",
    "vol": null,
    "price": 145,
