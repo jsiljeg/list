@@ -491,12 +491,6 @@
    "since": "2026-11-26"
   },
   {
-   "producer": "Jakopić",
-   "name": "Terbotz",
-   "where": "glass",
-   "since": "2026-11-28"
-  },
-  {
    "producer": "Deutz",
    "name": "Brut Classic",
    "where": "glass",
@@ -712,6 +706,11 @@
    "producer": "Patrick Piuze",
    "name": "Chablis Grand Cru Les Clos 2023",
    "since": "2026-12-09"
+  },
+  {
+   "producer": "Jakopić",
+   "name": "Terbotz",
+   "since": "2026-12-11"
   }
  ]
 }
