@@ -512,8 +512,15 @@
   let confirming = null;   /* {id, action} */
   const novoSaving = {};    /* id -> the NOVO save in flight */
   const cardErr = {};
+  /* id -> what the tapped button now says while the server works (owner,
+     2026-12-11: after "da, objavi" the button did not change at all, so a tap
+     looked lost). The row becomes one disabled button until the answer. */
+  const busy = {};
+  const BUSY = { objavi: "Pokrećem objavu…", odbaci: "Mičem…", ponovi: "Pokrećem ponovno…",
+    odgovor: "Šaljem odgovor…", ispravak: "Šaljem ispravke…" };
   const ASK = { objavi: ["da, objavi", "ok"], odbaci: ["da, odbaci vino", "all"] };
   function actRow(id, acts) {
+    if (busy[id]) return `<div class="ch-acts"><button class="nema ok" disabled aria-busy="true">${esc(busy[id])}</button></div>`;
     if (confirming && confirming.id === id) {
       const [label, cls] = ASK[confirming.action];
       return `<div class="ch-acts"><button class="nema ${cls}" data-act="${confirming.action}" data-sure="1" data-id="${esc(id)}">${label}</button>
@@ -716,6 +723,7 @@
     if (action === "ne") { confirming = null; renderNovo(); return; }
     if (ASK[action] && !(btn && btn.dataset.sure)) { confirming = { id, action }; renderNovo(); return; }
     confirming = null;
+    if (BUSY[action]) { busy[id] = BUSY[action]; renderNovo(); }
     try {
       if (action === "ponisti") { delete pending[id]; renderNovo(); return; }
       if (action === "novo") {
@@ -764,8 +772,10 @@
         await api(`/${id}/${path}`, { method: "POST", headers: { "content-type": "application/json" },
           body: JSON.stringify({ by: (window.adminWho && window.adminWho()) || "" }) });
       }
+      delete busy[id];
       await loadRequests();
-    } catch (e) { cardErr[id] = e.message; renderNovo(); }
+    } catch (e) { cardErr[id] = e.message; delete busy[id]; renderNovo(); }
+    finally { if (busy[id]) { delete busy[id]; renderNovo(); } }
   }
 
   /* The minute counters tick between polls. */

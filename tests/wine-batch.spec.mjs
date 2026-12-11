@@ -165,3 +165,13 @@ test("Dodaj vino: an already-listed card is not shown as a failure", () => {
   // the run's message must still start with the words the board looks for
   expect(readFileSync(".github/workflows/add-wine.yml", "utf8")).toMatch(/"Ovo vino je već na karti — ništa nije dodano\."/);
 });
+
+// 2026-12-11: "da, objavi" gave no sign of life until the server answered.
+// The tapped row turns into one disabled, pulsing "Pokrećem objavu…" button.
+test("Dodaj vino: a tapped action shows it is working", () => {
+  const src = readFileSync("js/admin-wines.js", "utf8");
+  expect(src).toMatch(/objavi: "Pokrećem objavu…"/);
+  expect(src).toMatch(/if \(busy\[id\]\) return `<div class="ch-acts"><button class="nema ok" disabled aria-busy="true">/);
+  expect(src).toMatch(/if \(BUSY\[action\]\) \{ busy\[id\] = BUSY\[action\]; renderNovo\(\); \}/);
+  expect(readFileSync("admin.html", "utf8")).toMatch(/\.nema\[aria-busy="true"\]/);
+});
