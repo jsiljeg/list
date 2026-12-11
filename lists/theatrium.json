@@ -2182,6 +2182,11 @@
          "vol": 0.5
         },
         {
+         "ref": "miani--merlot-2022",
+         "price": 250,
+         "new": true
+        },
+        {
          "ref": "soldera--case-basse-2020",
          "price": 1540,
          "anchor": 1540,

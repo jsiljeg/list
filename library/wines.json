@@ -17944,6 +17944,34 @@
     "es": "La mitad de este vino fermenta en barricas nuevas y luego reposa 7 a 8 meses sobre sus lías finas — algo inusual en Sancerre, y de ahí una redondez que el Sancerre clásico de depósito no tiene. La tensión se la devuelve el suelo: marga kimmeridgiense, la misma sobre la que crece Chablis. Rico en boca, salino y afilado en el final."
    },
    "notePlain": true
+  },
+  "miani--merlot-2022": {
+   "name": "Merlot 2022",
+   "producer": "Miani",
+   "insight": {
+    "grape": "Merlot",
+    "region": "Friuli Colli Orientali, Friuli",
+    "country": "IT",
+    "style": "red_full",
+    "body": "full",
+    "aromas": [
+     "plum",
+     "blackberry",
+     "chocolate",
+     "spice"
+    ],
+    "pairings": [
+     "beef",
+     "lamb",
+     "game",
+     "cheese_hard"
+    ],
+    "temp": "16–18",
+    "alcohol": "15",
+    "sweetness": "dry"
+   },
+   "terroir": "",
+   "notePlain": true
   }
  }
 }

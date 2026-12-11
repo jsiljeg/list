@@ -552,6 +552,7 @@
     "Mariano del Friuli": "马里亚诺-德尔弗留利",
     "Negrar": "内格拉尔",
     "Collio": "科利奥",
+    "Friuli Colli Orientali": "东弗留利山丘",
     "Korčula": "科尔丘拉",
     "Kras": "喀斯特",
     "Laškovec": "拉什科韦茨",
