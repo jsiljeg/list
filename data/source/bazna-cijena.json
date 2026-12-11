@@ -1748,6 +1748,14 @@
   },
   {
    "shelf": "bottle",
+   "ref": "miani--chardonnay-2024",
+   "vol": null,
+   "price": 150,
+   "date": "2026-12-11",
+   "source": "prvi dan na listi (upisao deploy)"
+  },
+  {
+   "shelf": "bottle",
    "ref": "miani--merlot-2022",
    "vol": null,
    "price": 250,
