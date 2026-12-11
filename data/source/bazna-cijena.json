@@ -1044,6 +1044,14 @@
   },
   {
    "shelf": "bottle",
+   "ref": "gian-luca-mazzella--paterico-taurasi-riserva-2020",
+   "vol": null,
+   "price": 1100,
+   "date": "2026-12-11",
+   "source": "prvi dan na listi (upisao deploy)"
+  },
+  {
+   "shelf": "bottle",
    "ref": "giuseppe-quintarelli--amabile-del-cere-2017",
    "vol": 0.375,
    "price": 495,
