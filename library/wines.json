@@ -18016,6 +18016,35 @@
    "tags": [
     "rare"
    ]
+  },
+  "miani--chardonnay-2024": {
+   "name": "Chardonnay 2024",
+   "producer": "Miani",
+   "insight": {
+    "grape": "Chardonnay",
+    "region": "Buttrio, Friuli Colli Orientali, Friuli",
+    "country": "IT",
+    "style": "white_rich",
+    "body": "full",
+    "aromas": [
+     "citrus",
+     "apricot",
+     "butter",
+     "smoke",
+     "wet_stone"
+    ],
+    "pairings": [
+     "poultry",
+     "white_fish",
+     "risotto",
+     "veal"
+    ],
+    "temp": "10–12",
+    "alcohol": "13.5",
+    "sweetness": "dry"
+   },
+   "terroir": "",
+   "notePlain": true
   }
  }
 }
