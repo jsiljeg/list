@@ -137,3 +137,19 @@ print(json.dumps([replay._resolve(o, b, t), replay._resolve(o2, b2, t2)]))`;
   expect(readFileSync(".github/wine-intake/replay.py", "utf8")).not.toMatch(/"--union"/);
   expect(readFileSync("scripts/card-placement.mjs", "utf8")).toMatch(/rc = 2/);
 });
+
+// 2026-12-11: the Miani Merlot and Chardonnay cards both added "Friuli Colli
+// Orientali" to zh-terms.js with different spellings, and the Chardonnay's
+// Buttrio was first in the hunk with nothing above it, so the publish gave up.
+// The new entry goes on top; main keeps its own value for the shared key.
+test("replay: a card's first entry in a hunk goes on top, main's value wins", () => {
+  const py = String.raw`
+import json, sys
+sys.path.insert(0, ".github/wine-intake")
+import replay
+o = ['    "Friuli Colli Orientali": "东弗留利山丘",']
+t = ['    "Buttrio": "布特里奥",', '    "Friuli Colli Orientali": "弗留利东部山丘",']
+print(json.dumps(replay._resolve(o, [], t), ensure_ascii=False))`;
+  const got = JSON.parse(execFileSync("python3", ["-c", py], { encoding: "utf8" }));
+  expect(got).toEqual(['    "Buttrio": "布特里奥",', '    "Friuli Colli Orientali": "东弗留利山丘",']);
+});

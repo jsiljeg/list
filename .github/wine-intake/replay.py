@@ -181,7 +181,17 @@ def _resolve(ours, base, theirs):
             continue
         prev = order[i - 1][1] if i else None
         if prev is None:
-            return None
+            # The card's first entry in this hunk (2026-12-11: two Miani cards
+            # both added "Friuli Colli Orientali"; the second card's Buttrio
+            # came before it, with nothing above it in the hunk). Put it on top
+            # of main's lines, one per line, where the dictionary is written
+            # that way; main keeps its own value for a key both added.
+            if per_line != 1 or not lines or len(_PAIR.findall(lines[0])) != 1:
+                return None
+            indent = re.match(r"\s*", lines[0]).group(0)
+            lines.insert(0, "%s%s: %s," % (indent, kt, vt))
+            po[k] = (kt, vt)
+            continue
         hit = None
         for j, ln in enumerate(lines):
             m = re.search(r'%s\s*:\s*(?:%s|-?\d+(?:\.\d+)?)' % (re.escape(prev), _STR), ln)
