@@ -646,11 +646,6 @@
    "since": "2026-12-01"
   },
   {
-   "producer": "Rizman",
-   "name": "Tribidrag 2022",
-   "since": "2026-12-08"
-  },
-  {
    "producer": "Boškinac",
    "name": "Cuvée Boškinac Crni 2018",
    "since": "2026-12-08"
@@ -710,6 +705,12 @@
   {
    "producer": "Pattes Loup",
    "name": "Chablis 2022",
+   "since": "2026-12-11"
+  },
+  {
+   "producer": "Rizman",
+   "name": "Tribidrag 2022",
+   "where": "glass",
    "since": "2026-12-11"
   }
  ]
