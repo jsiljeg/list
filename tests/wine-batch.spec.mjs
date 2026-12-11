@@ -153,3 +153,15 @@ print(json.dumps(replay._resolve(o, [], t), ensure_ascii=False))`;
   const got = JSON.parse(execFileSync("python3", ["-c", py], { encoding: "utf8" }));
   expect(got).toEqual(['    "Buttrio": "布特里奥",', '    "Friuli Colli Orientali": "东弗留利山丘",']);
 });
+
+// 2026-12-11: five "already on the list" cards from 24.11. still sat on the
+// board as "Nije uspjelo" with "pokušaj ponovno". They read "Već na karti",
+// offer only "makni", and leave after 3 days.
+test("Dodaj vino: an already-listed card is not shown as a failure", () => {
+  const src = readFileSync("js/admin-wines.js", "utf8");
+  expect(src).toMatch(/const alreadyListed = \(it\) => it\.status === "failed" && \/\^Ovo vino je već na karti\//);
+  expect(src).toMatch(/!\(alreadyListed\(it\) && old\(it\.updated_at\)\)/);
+  expect(src).toMatch(/alreadyListed\(it\) \? \["Već na karti", ""\]/);
+  // the run's message must still start with the words the board looks for
+  expect(readFileSync(".github/workflows/add-wine.yml", "utf8")).toMatch(/"Ovo vino je već na karti — ništa nije dodano\."/);
+});

@@ -464,8 +464,16 @@
   /* Cancelled requests are nobody's business any more, and a published wine
      belongs to Povijest after a few days (owner, 2026-10-11: "not sure what
      'Odustano' means"). */
+  /* A run that finds the wine already on the list adds nothing and reports a
+     failure (add-wine.yml, "already_listed"). That is an answer, not an error
+     (owner, 2026-12-11: five such cards from 24.11. still said "Nije uspjelo"
+     with "pokušaj ponovno", which invites sending the same bottle again). It
+     shows as "Već na karti", offers only "makni", and leaves after 3 days. */
+  const alreadyListed = (it) => it.status === "failed" && /^Ovo vino je već na karti/.test(it.error || "");
+  const old = (iso) => Date.now() - Date.parse(iso) > 3 * 86400000;
   const shown = () => items.filter((it) => it.status !== "cancelled" &&
-    !(it.status === "published" && Date.now() - Date.parse(it.published_at || it.updated_at) > 3 * 86400000));
+    !(it.status === "published" && old(it.published_at || it.updated_at)) &&
+    !(alreadyListed(it) && old(it.updated_at)));
 
   /* What a run is doing, step by step, with the time on the current one
      (owner, 2026-10-11: "we need to see the progress all the time"). The steps
@@ -516,7 +524,7 @@
   }
 
   function card(it) {
-    const [label, hint] = STATUS[it.status] || [it.status, ""];
+    const [label, hint] = alreadyListed(it) ? ["Već na karti", ""] : STATUS[it.status] || [it.status, ""];
     const r = it.result || {};
     const w = (r.draft && r.draft.wine) || null;
     const title = w ? `${w.producer} — ${w.name}` : (r.name || "Vino u obradi");
@@ -549,7 +557,10 @@
     if (["queued", "working", "publishing"].includes(it.status)) body = progress(it) +
       (it.status === "queued" ? actRow(it.id, [["odbaci", "odbaci vino"]]) : "");
     /* A failure says where it stopped, and that nothing has to be sent again. */
-    if (it.status === "failed") {
+    if (alreadyListed(it)) {
+      body = `<p class="muted">${esc(errText(it.error))}</p>
+      ${actRow(it.id, [["odbaci", "makni"]])}`;
+    } else if (it.status === "failed") {
       const lastStep = (it.progress || []).slice(-1)[0];
       body = `<p class="err">${esc(errText(it.error) || "Nepoznata greška")}</p>
       ${lastStep ? `<p class="muted small">Stalo kod: ${esc(lastStep.t)}.</p>` : ""}
