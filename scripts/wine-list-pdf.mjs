@@ -5,8 +5,9 @@
 
      node scripts/wine-list-pdf.mjs          # what guests see tonight (86'd left out)
      node scripts/wine-list-pdf.mjs --all    # every listing, 86'd ones marked
+     node scripts/wine-list-pdf.mjs --hidden # only the 86'd ones
 
-   Writes exports/karta-<date>[-sve].html and .pdf (gitignored; the prices are
+   Writes exports/karta-<date>[-sve|-sakrivena].html and .pdf (gitignored; the prices are
    public anyway, but a dated printout is not a source file). The PDF is
    printed by the local Chrome; CHROME=<path> overrides where it lives. */
 import fs from "node:fs";
@@ -16,6 +17,8 @@ import { execFileSync } from "node:child_process";
 import { ROOT, joinList } from "./lib/list.mjs";
 
 const ALL = process.argv.includes("--all");
+/* --hidden: only what is 86'd right now, glass and bottle (Filho, 2026-12-14) */
+const HID = process.argv.includes("--hidden");
 const { list } = joinList();
 const hidden = JSON.parse(fs.readFileSync(path.join(ROOT, "data/unavailable.json"), "utf8")).hidden || [];
 
@@ -48,7 +51,7 @@ for (const sec of list.sections) {
   for (const cat of sec.categories) {
     const trs = [];
     for (const g of cat.groups) {
-      const items = g.items.filter((w) => { const h = isHidden(w, sec); if (h && !ALL) left++; return ALL || !h; });
+      const items = g.items.filter((w) => { const h = isHidden(w, sec); if (HID) return h; if (h && !ALL) left++; return ALL || !h; });
       if (!items.length) continue;
       if (g.country) trs.push(`<tr class="ctry"><td colspan="4">${esc(hr.countries[g.country] || g.country)}</td></tr>`);
       for (const w of items) {
@@ -86,14 +89,14 @@ td:nth-child(1) { width: 44%; } td:nth-child(2) { width: 34%; }
 tr.ctry td { font-weight: 600; background: #f3efe6; padding-top: 1.3mm; }
 .vol, .off { color: #777; font-size: 8pt; }
 </style></head><body>
-<h1>Theatrium by Filho — vinska karta</h1>
-<p class="sub">Stanje ${d}.${mo}.${y}. · ${rows} stavki${ALL ? " · uključena i vina kojih trenutno nema" : left ? ` · bez ${left} vina kojih trenutno nema` : ""} · boce 0,75 l osim ako piše drukčije · „—” = berba nije navedena na karti</p>
+<h1>Theatrium by Filho — ${HID ? "vina kojih trenutno nema" : "vinska karta"}</h1>
+<p class="sub">Stanje ${d}.${mo}.${y}. · ${rows} stavki${HID ? " · sakrivena s karte (čaša i boca)" : ALL ? " · uključena i vina kojih trenutno nema" : left ? ` · bez ${left} vina kojih trenutno nema` : ""} · boce 0,75 l osim ako piše drukčije · „—” = berba nije navedena na karti</p>
 ${body.join("\n")}
 </body></html>`;
 
 const out = path.join(ROOT, "exports");
 fs.mkdirSync(out, { recursive: true });
-const base = path.join(out, `karta-${today}${ALL ? "-sve" : ""}`);
+const base = path.join(out, `karta-${today}${HID ? "-sakrivena" : ALL ? "-sve" : ""}`);
 fs.writeFileSync(base + ".html", html);
 const chrome = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 execFileSync(chrome, ["--headless=new", "--disable-gpu", "--no-pdf-header-footer",
