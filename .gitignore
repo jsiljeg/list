@@ -20,3 +20,4 @@ cards/
 
 # generated at deploy by scripts/list-since.mjs
 data/list-since.json
+exports/
