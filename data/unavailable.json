@@ -491,12 +491,6 @@
    "since": "2026-11-26"
   },
   {
-   "producer": "Deutz",
-   "name": "Brut Classic",
-   "where": "glass",
-   "since": "2026-11-28"
-  },
-  {
    "producer": "Benanti",
    "name": "Etna Bianco 2023",
    "where": "glass",
@@ -717,6 +711,11 @@
    "producer": "Bastian",
    "name": "Rose",
    "since": "2026-12-14"
+  },
+  {
+   "producer": "Deutz",
+   "name": "Brut Classic",
+   "since": "2026-12-15"
   }
  ]
 }
