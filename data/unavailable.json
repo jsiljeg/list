@@ -651,12 +651,6 @@
    "since": "2026-12-09"
   },
   {
-   "producer": "Petrač",
-   "name": "Bregh Blanc de Blancs",
-   "where": "glass",
-   "since": "2026-12-09"
-  },
-  {
    "producer": "Isole e Olena",
    "name": "Cabernet Sauvignon Collezione de Marchi 2013",
    "since": "2026-12-09"
@@ -725,6 +719,11 @@
    "producer": "Henri Giraud",
    "name": "Hommage au Pinot Noir",
    "since": "2026-12-18"
+  },
+  {
+   "producer": "Petrač",
+   "name": "Bregh Blanc de Blancs",
+   "since": "2026-12-21"
   }
  ]
 }
