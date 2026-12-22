@@ -18045,6 +18045,68 @@
    },
    "terroir": "",
    "notePlain": true
+  },
+  "moet-chandon--dom-perignon-2008": {
+   "name": "Dom Pérignon 2008",
+   "producer": "Moët & Chandon",
+   "insight": {
+    "grape": "Chardonnay 50%, Pinot Noir 50%",
+    "region": "Champagne",
+    "country": "FR",
+    "style": "champagne_prestige",
+    "body": "full",
+    "aromas": [
+     "citrus",
+     "peach",
+     "toast",
+     "smoke",
+     "sea_shell"
+    ],
+    "pairings": [
+     "white_fish",
+     "caviar",
+     "oysters",
+     "shellfish",
+     "solo"
+    ],
+    "temp": "10–12",
+    "alcohol": "12.5",
+    "dosage": "Brut"
+   },
+   "terroir": "Best of 17 Grands Crus + Hautvillers Premier Cru",
+   "ratings": [
+    {
+     "critic": "Jancis Robinson",
+     "score": "19/20"
+    },
+    {
+     "critic": "Vinous",
+     "score": "98"
+    },
+    {
+     "critic": "James Suckling",
+     "score": "98"
+    },
+    {
+     "critic": "Jeb Dunnuck",
+     "score": "98"
+    }
+   ],
+   "tags": [
+    "legendary_vintage",
+    "drinking_now"
+   ],
+   "notePlain": true,
+   "note": {
+    "hr": "Prvi put u povijesti Dom Pérignona berbe su izašle obrnutim redom: 2009. prije 2008. Hladno i sivo ljeto spasio je sunčan rujan, a vinu je trebalo više vremena — pa su mlađu berbu pustili naprijed, a ovu ostavili da čeka.",
+    "en": "For the first time in Dom Pérignon's history, two vintages came out in the wrong order: 2009 before 2008. A sunny September rescued a cool, grey summer, and the wine needed more time — so they let the younger vintage go first and kept this one waiting.",
+    "it": "Per la prima volta nella storia di Dom Pérignon due annate sono uscite in ordine inverso: la 2009 prima della 2008. Un settembre di sole salvò un'estate fresca e grigia, e al vino serviva più tempo — così hanno fatto passare avanti la più giovane e lasciato questa ad aspettare.",
+    "fr": "Pour la première fois dans l'histoire de Dom Pérignon, deux millésimes sont sortis dans le désordre : le 2009 avant le 2008. Un mois de septembre ensoleillé a sauvé un été frais et gris, et il fallait au vin plus de temps — on a donc laissé passer le plus jeune, et celui-ci a attendu.",
+    "de": "Zum ersten Mal in der Geschichte von Dom Pérignon kamen zwei Jahrgänge in umgekehrter Reihenfolge heraus: 2009 vor 2008. Ein sonniger September rettete einen kühlen, grauen Sommer, und der Wein brauchte mehr Zeit — also ließ man den jüngeren vor und diesen hier warten.",
+    "zh": "唐培里侬历史上第一次，两个年份颠倒了顺序上市：2009 年份先于 2008 年份。那年夏天凉爽阴沉，全靠九月的阳光挽回；而这款酒还需要更多时间——于是酒庄让更年轻的年份先走，把它留下来继续等待。",
+    "sl": "Prvič v zgodovini Dom Pérignona sta letnika izšla v obratnem vrstnem redu: 2009 pred 2008. Hladno in sivo poletje je rešil sončen september, vino pa je potrebovalo več časa — zato so mlajši letnik spustili naprej, tega pa pustili čakati.",
+    "es": "Por primera vez en la historia de Dom Pérignon, dos añadas salieron en orden inverso: la 2009 antes que la 2008. Un septiembre soleado salvó un verano fresco y gris, y el vino necesitaba más tiempo — así que dejaron pasar a la más joven y a esta la hicieron esperar."
+   }
   }
  }
 }
