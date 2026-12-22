@@ -18045,6 +18045,64 @@
    },
    "terroir": "",
    "notePlain": true
+  },
+  "moet-chandon--dom-perignon-2018": {
+   "name": "Dom Pérignon 2018",
+   "producer": "Moët & Chandon",
+   "insight": {
+    "grape": "Chardonnay 54%, Pinot Noir 46%",
+    "region": "Champagne",
+    "country": "FR",
+    "style": "champagne_prestige",
+    "body": "full",
+    "aromas": [
+     "citrus",
+     "jasmine",
+     "toast",
+     "smoke",
+     "wet_stone"
+    ],
+    "pairings": [
+     "white_fish",
+     "caviar",
+     "shellfish",
+     "veal",
+     "solo"
+    ],
+    "temp": "10–12",
+    "alcohol": "12.5",
+    "dosage": "Brut"
+   },
+   "terroir": "Best of 17 Grands Crus + Hautvillers Premier Cru",
+   "ratings": [
+    {
+     "critic": "Jancis Robinson",
+     "score": "18+/20"
+    },
+    {
+     "critic": "Vinous",
+     "score": "98"
+    },
+    {
+     "critic": "Wine Spectator",
+     "score": "96"
+    },
+    {
+     "critic": "James Suckling",
+     "score": "99"
+    }
+   ],
+   "notePlain": true,
+   "note": {
+    "hr": "Damien Hirst, umjetnik koji je morskog psa stavio u formaldehid, pogledao je štit Dom Pérignona i vidio leptira. Zato je plava etiketa složena kao krila na njegovim slikama Kaleidoscope. Novo je samo odijelo: u boci je isti 2018., prva berba koju je Vincent Chaperon potpisao kao šef podruma.",
+    "en": "Damien Hirst, the artist who put a shark in formaldehyde, looked at the Dom Pérignon shield and saw a butterfly. So the blue label is arranged like the wings in his Kaleidoscope paintings. Only the suit is new: inside is the same 2018, the first vintage Vincent Chaperon signed as cellar master.",
+    "it": "Damien Hirst, l'artista che ha messo uno squalo in formaldeide, ha guardato lo scudo di Dom Pérignon e ci ha visto una farfalla. Per questo l'etichetta blu è composta come le ali dei suoi quadri Kaleidoscope. Di nuovo c'è solo l'abito: dentro c'è lo stesso 2018, la prima annata firmata da Vincent Chaperon come chef de cave.",
+    "fr": "Damien Hirst, l'artiste qui a plongé un requin dans le formol, a regardé l'écusson de Dom Pérignon et y a vu un papillon. L'étiquette bleue est donc composée comme les ailes de ses tableaux Kaleidoscope. Seul l'habit est neuf : dans la bouteille, c'est le même 2018, le premier millésime signé par Vincent Chaperon comme chef de cave.",
+    "de": "Damien Hirst, der Künstler, der einen Hai in Formaldehyd einlegte, sah den Schild von Dom Pérignon an und erkannte einen Schmetterling. Deshalb ist das blaue Etikett angeordnet wie die Flügel auf seinen Kaleidoscope-Bildern. Neu ist nur der Anzug: In der Flasche ist derselbe 2018er, der erste Jahrgang, den Vincent Chaperon als Kellermeister signiert hat.",
+    "zh": "达米恩·赫斯特——就是把鲨鱼泡进福尔马林的那位艺术家——看着唐培里侬的盾形酒标，看到的却是一只蝴蝶。于是这张蓝色酒标像他《万花筒》画作里的蝶翼一样层层排开。换的只是外衣：瓶中仍是同一款 2018，也是 Vincent Chaperon 出任酒窖总监后署名的第一个年份。",
+    "sl": "Damien Hirst, umetnik, ki je morskega psa dal v formaldehid, je pogledal ščit Dom Pérignona in zagledal metulja. Zato je modra etiketa sestavljena kot krila na njegovih slikah Kaleidoscope. Nova je samo obleka: v steklenici je isti 2018, prvi letnik, ki ga je Vincent Chaperon podpisal kot vodja kleti.",
+    "es": "Damien Hirst, el artista que metió un tiburón en formol, miró el escudo de Dom Pérignon y vio una mariposa. Por eso la etiqueta azul está compuesta como las alas de sus cuadros Kaleidoscope. Solo el traje es nuevo: dentro está el mismo 2018, la primera añada que Vincent Chaperon firmó como jefe de bodega."
+   }
   }
  }
 }
