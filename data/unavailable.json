@@ -788,6 +788,11 @@
    "producer": "Krug",
    "name": "Krug 1996",
    "since": "2026-12-22"
+  },
+  {
+   "producer": "Krug",
+   "name": "Krug 2004",
+   "since": "2026-12-22"
   }
  ]
 }
