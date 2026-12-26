@@ -519,12 +519,6 @@
    "since": "2026-11-30"
   },
   {
-   "producer": "Benanti",
-   "name": "Etna Rosso 2023",
-   "where": "glass",
-   "since": "2026-11-30"
-  },
-  {
    "producer": "Meneghetti",
    "name": "Red 2020",
    "where": "glass",
@@ -796,6 +790,11 @@
   {
    "producer": "Benanti",
    "name": "Etna Bianco 2023",
+   "since": "2026-12-26"
+  },
+  {
+   "producer": "Benanti",
+   "name": "Etna Rosso 2023",
    "since": "2026-12-26"
   }
  ]
