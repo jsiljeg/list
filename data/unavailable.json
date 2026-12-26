@@ -508,11 +508,6 @@
    "since": "2026-11-30"
   },
   {
-   "producer": "Vie di Romans",
-   "name": "Friulano 2023",
-   "since": "2026-11-30"
-  },
-  {
    "producer": "Moret-Nominé",
    "name": "Syrah Le Fales 2024",
    "where": "glass",
@@ -795,6 +790,11 @@
   {
    "producer": "Benanti",
    "name": "Etna Rosso 2023",
+   "since": "2026-12-26"
+  },
+  {
+   "producer": "Vie di Romans",
+   "name": "Pinot Grigio 2023",
    "since": "2026-12-26"
   }
  ]
