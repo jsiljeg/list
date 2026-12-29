@@ -64,7 +64,14 @@ export function hiddenTest(rules) {
 
 /** The litres a price is quoted for, or null when the data has never said
  *  (a spirit's pour): never invented. */
-function litres(sec, cat, item) {
+/* Cup sizes for the coffee, which has no bottle and no shelf-wide measure
+   (owner, 2026-12-29: the usual sizes, Filho to confirm). Kept here rather
+   than as `vol` on the listing: `vol` is part of the bazna-cijena warrant key
+   and of the cjenik's šifra, and neither should change for a cup size. */
+const CUP = { espresso: 0.03, macchiato: 0.1 };
+
+function litres(sec, cat, item, ref) {
+  if (CUP[ref]) return CUP[ref];
   const m = String(cat.serving || "").match(/^([\d,.]+)\s*l$/);
   if (m) return Number(m[1].replace(",", "."));
   if (item.vol) return item.vol;
@@ -88,7 +95,7 @@ export function rows({ list, unavailable } = {}) {
         for (const item of g.items) {
           const ref = refs[i++] || "";
           if (item.price == null || hit(item, sec.id)) continue;
-          const l = litres(sec, cat, item);
+          const l = litres(sec, cat, item, ref);
           const glass = sec.id === "glass";
           out.push({
             naziv: [item.producer, item.name].filter(Boolean).join(" ") + (glass ? " (čaša)" : ""),

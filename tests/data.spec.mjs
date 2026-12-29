@@ -1511,3 +1511,12 @@ test("cjenik: the live archive fetch retries a 5xx, not a 4xx", () => {
   expect(fn).toMatch(/catch \(e\)/);
   expect(fn).toMatch(/tries/);
 });
+
+// 2026-12-29: Espresso and Macchiato went into the cjenik with no neto_kolicina.
+// Every row the cjenik publishes now carries a quantity.
+test("cjenik: every row has a quantity, the coffee included", async () => {
+  const m = await import("../scripts/make-cjenik.mjs");
+  const rows = m.rows();
+  expect(rows.filter((r) => r.neto_kolicina == null).map((r) => r.naziv)).toEqual([]);
+  expect(rows.find((r) => r.naziv === "Espresso")?.neto_kolicina).toBe(0.03);
+});
