@@ -812,6 +812,12 @@
    "name": "Terbotz",
    "where": "glass",
    "since": "2026-12-30"
+  },
+  {
+   "producer": "Tomac",
+   "name": "Diplomat",
+   "where": "glass",
+   "since": "2026-12-30"
   }
  ]
 }
