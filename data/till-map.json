@@ -500,6 +500,10 @@
    "ref": "edi-simcic--duet-lex-2022",
    "vol": 0.75
   },
+  "EGLY-OURIET, GRAND CRU BRUT TRAD. 0,75L": {
+   "ref": "egly-ouriet--grand-cru-brut-tradition",
+   "vol": 0.75
+  },
   "EGON M. KABINET": {
    "none": "nije na karti",
    "why": "Egon Müller Wiltinger Braune Kupp Kabinett (na karti je Scharzhof)"
