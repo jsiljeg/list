@@ -622,12 +622,6 @@
    "since": "2026-12-08"
   },
   {
-   "producer": "Petrač",
-   "name": "Bregh Rose",
-   "where": "glass",
-   "since": "2026-12-09"
-  },
-  {
    "producer": "Isole e Olena",
    "name": "Cabernet Sauvignon Collezione de Marchi 2013",
    "since": "2026-12-09"
@@ -818,6 +812,11 @@
    "name": "Diplomat",
    "where": "glass",
    "since": "2026-12-30"
+  },
+  {
+   "producer": "Petrač",
+   "name": "Bregh Rose",
+   "since": "2027-01-02"
   }
  ]
 }
