@@ -822,6 +822,16 @@
    "producer": "Pertois-Moriset",
    "name": "L'Année Millésime Grand Cru Blanc de Blancs 2017",
    "since": "2027-01-02"
+  },
+  {
+   "producer": "De Sousa",
+   "name": "Cuvée 3A Grand Cru",
+   "since": "2027-01-02"
+  },
+  {
+   "producer": "De Sousa",
+   "name": "Mycorhize Grand Cru",
+   "since": "2027-01-02"
   }
  ]
 }
