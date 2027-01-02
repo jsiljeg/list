@@ -834,6 +834,16 @@
    "producer": "Egly-Ouriet",
    "name": "Grand Cru Brut Tradition",
    "since": "2027-01-02"
+  },
+  {
+   "producer": "Jacques Selosse",
+   "name": "Initial Brut",
+   "since": "2027-01-02"
+  },
+  {
+   "producer": "Jacques Selosse",
+   "name": "Version Originale",
+   "since": "2027-01-02"
   }
  ]
 }
