@@ -802,12 +802,6 @@
    "since": "2026-12-28"
   },
   {
-   "producer": "Jakopić",
-   "name": "Terbotz",
-   "where": "glass",
-   "since": "2026-12-30"
-  },
-  {
    "producer": "Tomac",
    "name": "Diplomat",
    "where": "glass",
@@ -831,6 +825,11 @@
   {
    "producer": "De Sousa",
    "name": "Mycorhize Grand Cru",
+   "since": "2027-01-02"
+  },
+  {
+   "producer": "Jakopić",
+   "name": "Terbotz",
    "since": "2027-01-02"
   }
  ]
